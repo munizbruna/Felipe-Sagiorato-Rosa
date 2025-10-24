@@ -1,0 +1,6 @@
+@EstoqueMaterialC.Api_HostAddress = http://localhost:5072
+
+GET {{EstoqueMaterialC.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

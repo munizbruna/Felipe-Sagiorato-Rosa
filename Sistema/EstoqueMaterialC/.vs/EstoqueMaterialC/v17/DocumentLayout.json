@@ -1,0 +1,354 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc.api\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|solutionrelative:estoquematerialc.api\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|solutionrelative:estoquematerialc\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|solutionrelative:estoquematerialc\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|solutionrelative:estoquematerialc\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|solutionrelative:estoquematerialc\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|solutionrelative:estoquematerialc\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|solutionrelative:estoquematerialc\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|solutionrelative:estoquematerialc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|solutionrelative:estoquematerialc.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{80DC33D9-477A-4CAB-B682-9A01BC4829C7}|EstoqueMaterialC\\EstoqueMaterialC.csproj|solutionrelative:estoquematerialc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|solutionrelative:estoquematerialc.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc.api\\models\\movimentacaoestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|solutionrelative:estoquematerialc.api\\models\\movimentacaoestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc.api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|solutionrelative:estoquematerialc.api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc.api\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|solutionrelative:estoquematerialc.api\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|solutionrelative:estoquematerialc.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc.api\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|solutionrelative:estoquematerialc.api\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc.api\\controllers\\movimentacaoestoquescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|solutionrelative:estoquematerialc.api\\controllers\\movimentacaoestoquescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|solutionrelative:estoquematerialc.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc.api\\migrations\\20251017115916_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|solutionrelative:estoquematerialc.api\\migrations\\20251017115916_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|c:\\users\\42641417880\\source\\repos\\estoquematerialc\\estoquematerialc.api\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75898D92-FA26-489B-A57A-48364FEB847A}|EstoqueMaterialC.Api\\EstoqueMaterialC.Api.csproj|solutionrelative:estoquematerialc.api\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "EstoqueMaterialC\\Pages\\Counter.razor",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\Pages\\Counter.razor",
+              "RelativeToolTip": "EstoqueMaterialC\\Pages\\Counter.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T17:46:23.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "EstoqueMaterialC\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\Pages\\Home.razor",
+              "RelativeToolTip": "EstoqueMaterialC\\Pages\\Home.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T17:30:57.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "EstoqueMaterialC\\Pages\\Weather.razor",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\Pages\\Weather.razor",
+              "RelativeToolTip": "EstoqueMaterialC\\Pages\\Weather.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T17:30:57.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.razor",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\Pages\\Login.razor",
+              "RelativeDocumentMoniker": "EstoqueMaterialC\\Pages\\Login.razor",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\Pages\\Login.razor",
+              "RelativeToolTip": "EstoqueMaterialC\\Pages\\Login.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T13:24:18.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\App.razor",
+              "RelativeDocumentMoniker": "EstoqueMaterialC\\App.razor",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\App.razor",
+              "RelativeToolTip": "EstoqueMaterialC\\App.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T13:24:07.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EstoqueMaterialC.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EstoqueMaterialC.Api\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T13:21:05.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\_Imports.razor",
+              "RelativeDocumentMoniker": "EstoqueMaterialC\\_Imports.razor",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\_Imports.razor",
+              "RelativeToolTip": "EstoqueMaterialC\\_Imports.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T13:20:26.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EstoqueMaterialC\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EstoqueMaterialC\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T13:16:57.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\Program.cs",
+              "RelativeDocumentMoniker": "EstoqueMaterialC\\Program.cs",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC\\Program.cs",
+              "RelativeToolTip": "EstoqueMaterialC\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:14:31.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "EstoqueMaterialC.Api\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "EstoqueMaterialC.Api\\Controllers\\UsuariosController.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAA9wDsAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:21:08.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "EstoqueMaterialC.Api\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "EstoqueMaterialC.Api\\Controllers\\ProdutosController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFAAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:20:42.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MovimentacaoEstoquesController.cs",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Controllers\\MovimentacaoEstoquesController.cs",
+              "RelativeDocumentMoniker": "EstoqueMaterialC.Api\\Controllers\\MovimentacaoEstoquesController.cs",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Controllers\\MovimentacaoEstoquesController.cs",
+              "RelativeToolTip": "EstoqueMaterialC.Api\\Controllers\\MovimentacaoEstoquesController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:19:25.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "EstoqueMaterialC.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "EstoqueMaterialC.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:01:08.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20251017115916_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Migrations\\20251017115916_InitialCreate.cs",
+              "RelativeDocumentMoniker": "EstoqueMaterialC.Api\\Migrations\\20251017115916_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Migrations\\20251017115916_InitialCreate.cs",
+              "RelativeToolTip": "EstoqueMaterialC.Api\\Migrations\\20251017115916_InitialCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T11:59:17.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "EstoqueMaterialC.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\appsettings.json",
+              "RelativeToolTip": "EstoqueMaterialC.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T11:51:01.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EstoqueMaterialC.Api\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EstoqueMaterialC.Api\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T11:45:18.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Program.cs",
+              "RelativeDocumentMoniker": "EstoqueMaterialC.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Program.cs",
+              "RelativeToolTip": "EstoqueMaterialC.Api\\Program.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAA8AAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T11:42:29.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MovimentacaoEstoque.cs",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Models\\MovimentacaoEstoque.cs",
+              "RelativeDocumentMoniker": "EstoqueMaterialC.Api\\Models\\MovimentacaoEstoque.cs",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Models\\MovimentacaoEstoque.cs",
+              "RelativeToolTip": "EstoqueMaterialC.Api\\Models\\MovimentacaoEstoque.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T11:38:44.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Models\\Produto.cs",
+              "RelativeDocumentMoniker": "EstoqueMaterialC.Api\\Models\\Produto.cs",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Models\\Produto.cs",
+              "RelativeToolTip": "EstoqueMaterialC.Api\\Models\\Produto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T11:36:52.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "EstoqueMaterialC.Api\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\42641417880\\source\\repos\\EstoqueMaterialC\\EstoqueMaterialC.Api\\Models\\Usuario.cs",
+              "RelativeToolTip": "EstoqueMaterialC.Api\\Models\\Usuario.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T11:35:50.805Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
